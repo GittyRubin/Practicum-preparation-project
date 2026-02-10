@@ -1,0 +1,6 @@
+@TaxAuthority.ServiceSystem_HostAddress = http://localhost:5190
+
+GET {{TaxAuthority.ServiceSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
